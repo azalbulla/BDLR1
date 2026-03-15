@@ -451,6 +451,8 @@ if __name__ == '__main__':
         print("\nУдаление столбца 'phone'")
         db.drop_column('students', 'phone')
 
+        db.show_structure('students')
+
         #Метод 6
         print("\nУДАЛЕНИЕ ТАБЛИЦЫ")
         #db.drop_table('students')
