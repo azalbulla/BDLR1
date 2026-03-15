@@ -450,7 +450,7 @@ if __name__ == '__main__':
         #Метод 7
         print("\nУдаление столбца 'phone'")
         db.drop_column('students', 'phone')
-
+        print("\nСтруктура таблицы после удаления столбца 'phone':")
         db.show_structure('students')
 
         #Метод 6
